@@ -1,0 +1,51 @@
+#container {
+    display: none;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: flex-start; /* Ausrichtung des Inhalts nach links */
+    align-items: center; /* Vertikale Zentrierung */
+    height: 100vh; /* Höhe des Viewports */
+}
+
+/* Container für jedes Icon und den Text */
+.icon-container {
+    display: flex;
+    flex-direction: column; /* Vertikale Ausrichtung der Icons und Texte */
+    align-items: center;
+    margin: 20px; /* Abstand zwischen den Icon-Containern */
+}
+
+/* Runder Kasten für jedes Icon */
+.icon-box {
+    background-color: #d2d2d2c5; /* Graue Hintergrundfarbe */
+    border-radius: 50%; /* Runde Form */
+    padding: 10px; /* Abstand innerhalb des Kreises */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 90%;
+}
+
+/* Stil für Icons */
+.icon {
+    width: 25px; /* Größe der Icons */
+    height: 25px;
+}
+
+/* Text-Stil */
+.text {
+    font-size: 12px;
+    color: rgb(0, 0, 0); /* Schwarze Schriftfarbe */
+    font-weight: bold;
+    margin-top: 10px; /* Abstand zwischen Icon und Text */
+    background-color: #d2d2d2c5;
+    border-radius: 10%;
+    padding: 2px;
+    opacity: 90%;
+}
